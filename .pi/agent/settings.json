@@ -29,7 +29,8 @@
     "ls",
     "read",
     "write",
-    "codemode"
+    "codemode",
+    "tool_search"
   ],
   "doubleEscapeAction": "tree",
   "editorPaddingX": 0,
@@ -72,10 +73,10 @@
     "npm"
   ],
   "outputPad": 1,
-  "packages": [],
-  "prompts": [
-    "Solve tasks directly using the available tools and your own reasoning. Do not write standalone Python/JavaScript scripts to perform file edits, searches, or analysis unless I explicitly ask for a script."
+  "packages": [
+    "npm:pi-multiedit"
   ],
+  "prompts": [],
   "quietStartup": true,
   "retry": {
     "baseDelayMs": 2000,
