@@ -60,9 +60,11 @@
   "default_agent": "build",
   "experimental": {
     "artifacts": false,
+    "codemode_agents": true,
     "full_codemode": true,
     "image_generate": true,
     "location_idle_timeout": "60 minutes",
+    "machines": false,
     "policies": [
       {
         "action": "tool.use",
