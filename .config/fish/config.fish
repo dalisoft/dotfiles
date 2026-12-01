@@ -153,9 +153,7 @@ set -gx CLAUDE_CODE_DISABLE_BUNDLED_SKILLS 1
 # Local AI models caching
 # See link for more info
 # https://unsloth.ai/docs/basics/claude-code#fixing-90-slower-inference-in-claude-code
-set -e CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC
 set -gx CLAUDE_CODE_ATTRIBUTION_HEADER 0
-set -gx CLAUDE_CODE_ENABLE_TELEMETRY 0
 set -gx OTEL_METRICS_INCLUDE_REPOSITORY 0
 
 # Tricks / Optimizations
@@ -250,8 +248,12 @@ set -gx CLAUDE_CODE_SUBAGENT_MODEL_FORCE 1
 set -gx COMMANDCODE_SKIP_UPDATES 1
 
 # Privacy
-set -gx CMD_ZDR 1
+set -e CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC
+set -e CLAUDE_CODE_ENABLE_TELEMETRY
+set -gx CLAUDE_CODE_DISABLE_FEATURE_FLAGS 1
 set -gx CMD_DISABLE_REMOTE_MODEL_CATALOG 1
+set -gx CMD_ZDR 1
+set -gx DISABLE_GROWTHBOOK 1
 
 # ********************************
 # ********** OpenCode ************
