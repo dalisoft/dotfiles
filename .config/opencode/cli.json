@@ -14,6 +14,9 @@
     "view": "auto",
     "wrap": "word"
   },
+  "experimental": {
+    "session-find": true
+  },
   "leader": {
     "timeout": 1000
   },
