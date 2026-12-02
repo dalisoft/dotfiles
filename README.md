@@ -22,7 +22,7 @@ Configuration mostly should be compatible with 5 last previous versions.
 | Name        | Reference                                                          | Version  | Compatible         |
 | ----------- | ------------------------------------------------------------------ | -------- | ------------------ |
 | Claude Code | [`.claude/settings.json`](.claude/settings.json)                   | v2.1.333 | v2.1.324 and later |
-| CommandCode | [`.commandcode`](.commandcode)                                     | v1.93.4  | v1.90.0 and later  |
+| CommandCode | [`.commandcode`](.commandcode)                                     | v1.93.6  | v1.91.0 and later  |
 | OpenCode    | [`.config/opencode/opencode.json`](.config/opencode/opencode.json) | v2.4.3   | v2.2.6 and later   |
 | Pi          | [`.pi/agent/settings.json`](.pi/agent/settings.json)               | v1.7.0   | v1.1.0 and later   |
 
