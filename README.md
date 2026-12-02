@@ -17,7 +17,7 @@
 
 ### AI Agents
 
-Configuration mostly should be compatible with 5 last previous versions.
+Configuration mostly should be compatible with 10 last previous versions.
 
 | Name        | Reference                                                          | Version  | Compatible         |
 | ----------- | ------------------------------------------------------------------ | -------- | ------------------ |
