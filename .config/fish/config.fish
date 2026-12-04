@@ -402,6 +402,9 @@ fish_add_path -g "$ANDROID_HOME/tools/bin"
 fish_add_path -g "$ANDROID_HOME/platform-tools"
 fish_add_path -g "$JAVA_HOME/bin" # Java
 
+# AI: Qoder CLI
+fish_add_path -p -m "$HOME/.qoder/entry"
+
 # Load aliases
 source $FISH_PATH/alias.fish
 
