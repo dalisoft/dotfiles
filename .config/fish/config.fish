@@ -349,7 +349,11 @@ set -gx T3CODE_TELEMETRY_ENABLED false
 set -gx T3CODE_OTEL_SDK_DISABLED true
 
 # Overall Privacy
+set -gx OTEL_LOG_USER_PROMPTS 0
+set -gx OTEL_LOGS_EXPORTER none
+set -gx OTEL_METRICS_EXPORTER none
 set -gx OTEL_SDK_DISABLED true
+set -gx OTEL_TRACES_EXPORTER none
 
 # ********************************
 # ********* PATH of env **********

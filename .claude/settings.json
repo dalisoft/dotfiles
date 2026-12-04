@@ -175,9 +175,13 @@
     "ENABLE_TOOL_SEARCH": "1",
     "FORCE_AUTOUPDATE_PLUGINS": "0",
     "OTEL_LOG_MESSAGE_CONTENT": "false",
+    "OTEL_LOG_USER_PROMPTS": "0",
+    "OTEL_LOGS_EXPORTER": "none",
+    "OTEL_METRICS_EXPORTER": "none",
     "OTEL_METRICS_INCLUDE_REPOSITORY": "0",
     "OTEL_RESOURCE_INCLUDE_HOST": "0",
-    "OTEL_SDK_DISABLED": "true"
+    "OTEL_SDK_DISABLED": "true",
+    "OTEL_TRACES_EXPORTER": "none"
   },
   "externalEditorContext": false,
   "extraKnownMarketplaces": {},
