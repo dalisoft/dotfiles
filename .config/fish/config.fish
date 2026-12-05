@@ -14,8 +14,10 @@ set -gx FISH_FUNCTIONS_PATH "$FISH_PATH/functions"
 set -gx BAT_THEME ansi # bat/batcat theme
 set -gx BAT_PAGER "less -R --mouse --quit-if-one-screen"
 set -gx DELTA_PAGER "less -R --mouse --quit-if-one-screen"
-set -gx MOZ_USE_OMTC 1 # Firefox for Linux patch
-set -gx NFANCURVE_PATH "$HOME/nfancurve" # nFanCurve Linux patch
+if test (uname) = Linux
+    set -gx MOZ_USE_OMTC 1 # Firefox for Linux patch
+    set -gx NFANCURVE_PATH "$HOME/nfancurve" # nFanCurve Linux patch
+end
 
 # Privacy settings
 set -gx HOMEBREW_NO_ANALYTICS 1 # Homebrew disable telemetry
@@ -408,6 +410,9 @@ fish_add_path -g "$JAVA_HOME/bin" # Java
 
 # AI: Qoder CLI
 fish_add_path -p -m "$HOME/.qoder/entry"
+
+# AI: MiniMax Code
+fish_add_path -p -m "$HOME/.minimax-code/bin"
 
 # Load aliases
 source $FISH_PATH/alias.fish
