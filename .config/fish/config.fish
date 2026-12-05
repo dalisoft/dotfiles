@@ -258,10 +258,10 @@ set -gx COMMANDCODE_SKIP_UPDATES 1
 # Privacy
 set -e CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC
 set -e CLAUDE_CODE_ENABLE_TELEMETRY
-set -gx CLAUDE_CODE_DISABLE_FEATURE_FLAGS 1
+set -gx CLAUDE_CODE_DISABLE_FEATURE_FLAGS 1 # Remote Control requires
 set -gx CMD_DISABLE_REMOTE_MODEL_CATALOG 1
 set -gx CMD_ZDR 1
-set -gx DISABLE_GROWTHBOOK 1
+set -gx DISABLE_GROWTHBOOK 1 # Remote Control requires
 
 # ********************************
 # ********** OpenCode ************
