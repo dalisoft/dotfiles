@@ -204,7 +204,7 @@
   "inputNeededNotifEnabled": true,
   "isolatePeerMachines": false,
   "leftArrowOpensAgents": true,
-  "maxEffortLevel": "high",
+  "maxEffortLevel": "max",
   "model": "opus",
   "modelSettings": {
     "claude-fable-5-1": {
