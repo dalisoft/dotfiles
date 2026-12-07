@@ -72,6 +72,16 @@
         "resource": "shell:sudo *"
       },
       {
+        "action": "experimental.tool.auto",
+        "effect": "allow",
+        "resource": "*"
+      },
+      {
+        "action": "experimental.permission.save",
+        "effect": "deny",
+        "resource": "*"
+      },
+      {
         "action": "provider.use",
         "effect": "deny",
         "resource": "*"
@@ -406,6 +416,9 @@
   "plugins": [],
   "providers": {
     "opencode": {
+      "compatibility": {
+        "requireSignature": false
+      },
       "models": {
         "beam-free": {
           "disabled": false
@@ -668,6 +681,9 @@
       }
     },
     "opencode-go": {
+      "compatibility": {
+        "requireSignature": false
+      },
       "models": {
         "beam-free": {
           "disabled": false
@@ -798,6 +814,9 @@
       }
     },
     "zai-coding-plan": {
+      "compatibility": {
+        "requireSignature": false
+      },
       "models": {
         "glm-5.3": {
           "disabled": false

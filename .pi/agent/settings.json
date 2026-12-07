@@ -39,7 +39,6 @@
     "zai/glm-5.3",
     "zai/glm-5.3-flash"
   ],
-  "enableInstallTelemetry": false,
   "enableSkillCommands": true,
   "extensions": [],
   "externalEditor": "code --wait",

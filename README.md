@@ -23,7 +23,7 @@ Configuration mostly should be compatible with 10 last previous versions.
 | ----------- | ------------------------------------------------------------------ | -------- | ------------------ |
 | Claude Code | [`.claude/settings.json`](.claude/settings.json)                   | v2.1.337 | v2.1.328 and later |
 | CommandCode | [`.commandcode`](.commandcode)                                     | v1.95.0  | v1.92.0 and later  |
-| OpenCode    | [`.config/opencode/opencode.json`](.config/opencode/opencode.json) | v2.4.3   | v2.2.6 and later   |
+| OpenCode    | [`.config/opencode/opencode.json`](.config/opencode/opencode.json) | v2.4.5   | v2.3.0 and later   |
 | Pi          | [`.pi/agent/settings.json`](.pi/agent/settings.json)               | v1.8.0   | v1.2.0 and later   |
 
 ### AI MCP Auth
