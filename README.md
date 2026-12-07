@@ -21,7 +21,7 @@ Configuration mostly should be compatible with 10 last previous versions.
 
 | Name        | Reference                                                          | Version  | Compatible         |
 | ----------- | ------------------------------------------------------------------ | -------- | ------------------ |
-| Claude Code | [`.claude/settings.json`](.claude/settings.json)                   | v2.1.334 | v2.1.325 and later |
+| Claude Code | [`.claude/settings.json`](.claude/settings.json)                   | v2.1.337 | v2.1.328 and later |
 | CommandCode | [`.commandcode`](.commandcode)                                     | v1.93.6  | v1.91.0 and later  |
 | OpenCode    | [`.config/opencode/opencode.json`](.config/opencode/opencode.json) | v2.4.3   | v2.2.6 and later   |
 | Pi          | [`.pi/agent/settings.json`](.pi/agent/settings.json)               | v1.7.0   | v1.1.0 and later   |
