@@ -330,3 +330,6 @@ typings/
 
 # OpenCode Browse
 .config/browse
+
+# ZCode
+.config/zcode-acp/sandbox.json
