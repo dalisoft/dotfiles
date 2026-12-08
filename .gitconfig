@@ -123,6 +123,16 @@
 	rerereUnresolved = 30
 [column]
 	ui = auto
+[url "https://github.com/"]
+	insteadOf = git@github.com:
+	insteadOf = ssh://git@github.com/
+[url "git@github.com:"]
+	pushInsteadOf = git@github.com:
+	pushInsteadOf = ssh://git@github.com/
+	pushInsteadOf = https://github.com/
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
 [url "ssh://git@"]
 	insteadOf = git://
 [includeIf "gitdir:~/Desktop/OS-nanoexpress-js/"]
