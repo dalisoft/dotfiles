@@ -416,6 +416,9 @@ fish_add_path -g "$ANDROID_HOME/tools/bin"
 fish_add_path -g "$ANDROID_HOME/platform-tools"
 fish_add_path -g "$JAVA_HOME/bin" # Java
 
+# AI: OpenCode
+fish_add_path -p -m "$HOME/.opencode/bin"
+
 # AI: Qoder CLI
 fish_add_path -p -m "$HOME/.qoder/entry"
 
