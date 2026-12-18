@@ -365,6 +365,9 @@ set -gx OTEL_METRICS_EXPORTER none
 set -gx OTEL_SDK_DISABLED true
 set -gx OTEL_TRACES_EXPORTER none
 
+# Accounts
+set -gx AGY_CLI_FORCE_FILE_TOKEN_STORAGE 1
+
 # ********************************
 # ********* PATH of env **********
 # ********************************
