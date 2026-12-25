@@ -147,7 +147,7 @@
     "CLAUDE_CODE_RETRY_WATCHDOG_USAGE_LIMIT_RECHECK_MS": "60000",
     "CLAUDE_CODE_SIMPLE_SYSTEM_PROMPT": "1",
     "CLAUDE_CODE_STOP_HOOK_BLOCK_CAP": "8",
-    "CLAUDE_CODE_SUBAGENT_EFFORT": "high",
+    "CLAUDE_CODE_SUBAGENT_EFFORT": "medium",
     "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet",
     "CLAUDE_CODE_SUBAGENT_MODEL_FORCE": "1",
     "CLAUDE_CODE_SUBAGENT_PROMPT_CACHE_TTL": "1h",
@@ -224,6 +224,12 @@
     },
     "claude-sonnet-5-5": {
       "effortLevel": "high"
+    },
+    "claude-opus-5-6": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-6": {
+      "effortLevel": "medium"
     }
   },
   "outputStyle": "default",
