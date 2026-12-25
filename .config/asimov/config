@@ -1,0 +1,5 @@
+[scan]
+extra = ~/Desktop
+
+[app_caches]
+enabled = true
